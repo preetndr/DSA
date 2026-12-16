@@ -111,9 +111,9 @@ class LinkedList:
 def main():
     data = list(map(int, sys.stdin.read().split()))
 
-    ll = LinkedList(data[1:])
+    ll = LinkedList(data[1:-1])
 
-    sys.stdout.write(str(ll.find_middle()))
+    sys.stdout.write(str(ll.kth_from_end(data[-1])))
 
 
 main()
