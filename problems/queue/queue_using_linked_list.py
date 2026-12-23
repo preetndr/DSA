@@ -34,6 +34,9 @@ class Queue:
 
             self.length -= 1
 
+        if self.head is None:
+            self.tail = None
+
         return val
 
     def front(self):
@@ -83,4 +86,5 @@ def main():
     sys.stdout.write("\n".join(out) + ("\n" if out else ""))
 
 
-main()
+if __name__ == "__main__":
+    main()
